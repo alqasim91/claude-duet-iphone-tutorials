@@ -2,7 +2,7 @@
 
 *Let it shop around*
 
-- **Watch:** coming soon
+- **Watch:** [Get quotes for you on Google Drive](https://drive.google.com/file/d/1rVSf8LhRKfQItsG5EhNEAQdY5R1uI4po/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover

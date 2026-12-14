@@ -2,7 +2,7 @@
 
 *Only what needs you*
 
-- **Watch:** coming soon
+- **Watch:** [Clean up your inbox on Google Drive](https://drive.google.com/file/d/1d-TifsuEO1Vb3VS0JW2mS55Jh33ojXla/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover

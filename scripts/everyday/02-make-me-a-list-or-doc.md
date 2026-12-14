@@ -2,7 +2,7 @@
 
 *Files you can keep and edit*
 
-- **Watch:** coming soon
+- **Watch:** [Make me a list or doc on Google Drive](https://drive.google.com/file/d/1pbYXuBRORcUdiF9YU-qHaZLSyFglklWB/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover

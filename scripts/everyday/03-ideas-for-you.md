@@ -2,7 +2,7 @@
 
 *Suggested tasks*
 
-- **Watch:** coming soon
+- **Watch:** [Ideas for you on Google Drive](https://drive.google.com/file/d/16tBAB3NdRhjGzdBDJtjqg5yvWSvIWjNs/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover

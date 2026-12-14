@@ -2,7 +2,7 @@
 
 *Letters, bills, and receipts*
 
-- **Watch:** coming soon
+- **Watch:** [Snap it and ask on Google Drive](https://drive.google.com/file/d/1zHKSv_cEBzqw2H3aCTMDFwuFe2SYkise/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover

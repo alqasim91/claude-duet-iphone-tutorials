@@ -2,7 +2,7 @@
 
 *Carry on at your computer*
 
-- **Watch:** coming soon
+- **Watch:** [Your Mac or the web on Google Drive](https://drive.google.com/file/d/1QZTqc9Favo1j_otvsA89w_zM2yR_konq/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover

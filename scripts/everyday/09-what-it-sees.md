@@ -2,7 +2,7 @@
 
 *And deleting your data*
 
-- **Watch:** coming soon
+- **Watch:** [What it sees on Google Drive](https://drive.google.com/file/d/1Owm0aFi1lJyR39CS3iPyxeMe9yNWc3Jq/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover

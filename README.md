@@ -34,22 +34,22 @@ Short vertical videos that show how to use the **Claude Duet** iPhone app, one f
 
 The credit offer runs until January 8, 2027, per the Help Center on December 13, 2026. These two videos will date quickly after that.
 
-## Everyday tips (10 videos, coming soon)
+## Everyday tips (10 videos)
 
 | # | Video | What you learn | Script |
 |---|---|---|---|
-| 1 | Tell me when they reply | Let it watch for you | [script](scripts/everyday/01-tell-me-when-they-reply.md) |
-| 2 | Make me a list or doc | Files you can keep and edit | [script](scripts/everyday/02-make-me-a-list-or-doc.md) |
-| 3 | Ideas for you | Suggested tasks | [script](scripts/everyday/03-ideas-for-you.md) |
-| 4 | Your Mac or the web | Carry on at your computer | [script](scripts/everyday/04-your-mac-or-the-web.md) |
-| 5 | Duet or the Claude app | Which one to open | [script](scripts/everyday/05-duet-or-the-claude-app.md) |
-| 6 | Get quotes for you | Let it shop around | [script](scripts/everyday/06-get-quotes-for-you.md) |
-| 7 | Task, channel, or chat | Which to use when | [script](scripts/everyday/07-task-channel-or-chat.md) |
-| 8 | Clean up your inbox | Only what needs you | [script](scripts/everyday/08-clean-up-your-inbox.md) |
-| 9 | What it sees | And deleting your data | [script](scripts/everyday/09-what-it-sees.md) |
-| 10 | Snap it and ask | Letters, bills, and receipts | [script](scripts/everyday/10-snap-it-and-ask.md) |
+| 1 | [Tell me when they reply](https://drive.google.com/file/d/1B5JiwC3Ks_JgPgdCvpuY7uUNmPga8k2b/view) | Let it watch for you | [script](scripts/everyday/01-tell-me-when-they-reply.md) |
+| 2 | [Make me a list or doc](https://drive.google.com/file/d/1pbYXuBRORcUdiF9YU-qHaZLSyFglklWB/view) | Files you can keep and edit | [script](scripts/everyday/02-make-me-a-list-or-doc.md) |
+| 3 | [Ideas for you](https://drive.google.com/file/d/16tBAB3NdRhjGzdBDJtjqg5yvWSvIWjNs/view) | Suggested tasks | [script](scripts/everyday/03-ideas-for-you.md) |
+| 4 | [Your Mac or the web](https://drive.google.com/file/d/1QZTqc9Favo1j_otvsA89w_zM2yR_konq/view) | Carry on at your computer | [script](scripts/everyday/04-your-mac-or-the-web.md) |
+| 5 | [Duet or the Claude app](https://drive.google.com/file/d/1SKeggMuLQlG7NnDyPg5dd5JqcgeLD9TL/view) | Which one to open | [script](scripts/everyday/05-duet-or-the-claude-app.md) |
+| 6 | [Get quotes for you](https://drive.google.com/file/d/1rVSf8LhRKfQItsG5EhNEAQdY5R1uI4po/view) | Let it shop around | [script](scripts/everyday/06-get-quotes-for-you.md) |
+| 7 | [Task, channel, or chat](https://drive.google.com/file/d/1mzs3EyBiRveqipO4fXYKCr2IRGm5YrLW/view) | Which to use when | [script](scripts/everyday/07-task-channel-or-chat.md) |
+| 8 | [Clean up your inbox](https://drive.google.com/file/d/1d-TifsuEO1Vb3VS0JW2mS55Jh33ojXla/view) | Only what needs you | [script](scripts/everyday/08-clean-up-your-inbox.md) |
+| 9 | [What it sees](https://drive.google.com/file/d/1Owm0aFi1lJyR39CS3iPyxeMe9yNWc3Jq/view) | And deleting your data | [script](scripts/everyday/09-what-it-sees.md) |
+| 10 | [Snap it and ask](https://drive.google.com/file/d/1zHKSv_cEBzqw2H3aCTMDFwuFe2SYkise/view) | Letters, bills, and receipts | [script](scripts/everyday/10-snap-it-and-ask.md) |
 
-Standalone: **Claude, Cowork, or Claude Duet?** Which app to open for what (coming soon, [script](scripts/standalone/claude-cowork-or-duet.md)).
+Standalone: **[Claude or Claude Duet?](https://drive.google.com/file/d/1H8eWPIgC2BiV7BSDulg3UaaPuO_8JD5R/view)** Which app to open, and when ([script](scripts/standalone/claude-or-claude-duet.md)).
 
 ## Repository layout
 

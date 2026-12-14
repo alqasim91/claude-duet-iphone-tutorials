@@ -2,7 +2,7 @@
 
 *Let it watch for you*
 
-- **Watch:** coming soon
+- **Watch:** [Tell me when they reply on Google Drive](https://drive.google.com/file/d/1B5JiwC3Ks_JgPgdCvpuY7uUNmPga8k2b/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover

@@ -2,7 +2,7 @@
 
 *Which to use when*
 
-- **Watch:** coming soon
+- **Watch:** [Task, channel, or chat on Google Drive](https://drive.google.com/file/d/1mzs3EyBiRveqipO4fXYKCr2IRGm5YrLW/view)
 - **Format:** vertical 9:16, about 90 seconds, AI voiceover
 
 ## Voiceover
