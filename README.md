@@ -1,12 +1,12 @@
-<p align="center"><img src="docs/assets/banner.png" alt="Claude Duet on iPhone: 23 short video tutorials" width="100%"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="Claude Duet on iPhone: 25 short video tutorials" width="100%"></p>
 
 <p align="center">
   <a href="https://alqasim91.github.io/claude-duet-iphone-tutorials/"><img src="https://img.shields.io/badge/Open%20the%20interactive%20board-d97757?style=for-the-badge" alt="Open the interactive board"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/videos-23-1c1a17" alt="23 videos">
-  <img src="https://img.shields.io/badge/length-~90s%20each-1c1a17" alt="About 90 seconds each">
+  <img src="https://img.shields.io/badge/videos-25-1c1a17" alt="25 videos">
+  <img src="https://img.shields.io/badge/length-~90s%20to%202.5%20min-1c1a17" alt="About 90 seconds to 2.5 minutes">
   <img src="https://img.shields.io/badge/format-9%3A16%20vertical-1c1a17" alt="Vertical 9:16">
   <img src="https://img.shields.io/badge/license-CC%20BY%204.0-58a08c" alt="License CC BY 4.0">
   <img src="https://img.shields.io/badge/status-unofficial-8c78c8" alt="Unofficial">
@@ -27,10 +27,12 @@ flowchart LR
   A["Start Here<br/>10 videos"] --> B["Credit Tips<br/>2 videos"]
   A --> C["Everyday Tips<br/>10 videos"]
   C --> D["Claude or Claude Duet?<br/>standalone"]
+  A --> E["Power User Tips<br/>2 videos"]
   style A fill:#d97757,color:#171614,stroke:#d97757
   style B fill:#d6a548,color:#171614,stroke:#d6a548
   style C fill:#58a08c,color:#171614,stroke:#58a08c
   style D fill:#8c78c8,color:#171614,stroke:#8c78c8
+  style E fill:#6096d6,color:#171614,stroke:#6096d6
 ```
 
 Watch **Start Here** in order. After that, pick any tip you need.
@@ -675,9 +677,84 @@ About two minutes on when to open the Claude app and when to open Claude Duet.
 
 </details>
 
+## 5. Power user tips: your Mac's Chrome, from your phone
+
+Two setup walkthroughs for jobs that need your Mac's Chrome, where the file has to end up in Google Drive so you can open it on your phone. The first saves Chrome downloads straight into Drive; the second uses a helper session in the Claude app for Mac.
+
+<table>
+<tr><td width="33%" valign="top"><a href="https://drive.google.com/file/d/1Yxk6v07Xi9cQLd2eQ0ZXTbMgOlVdgHbW/view"><img src="docs/assets/thumbs/power-01.png" alt="01. Use your Mac's Chrome from your phone"></a><br><b>01. Use your Mac's Chrome from your phone</b><br><sub>Downloads straight to Google Drive · <a href="scripts/power-user/01-use-your-mac-s-chrome-from-your-phone.md">script</a></sub></td><td width="33%" valign="top"><a href="https://drive.google.com/file/d/17zXopVYilGNsk85lgNNQsF-R9hUy-pQD/view"><img src="docs/assets/thumbs/power-02.png" alt="02. Send Mac downloads to Drive"></a><br><b>02. Send Mac downloads to Drive</b><br><sub>A helper session on your Mac · <a href="scripts/power-user/02-send-mac-downloads-to-drive.md">script</a></sub></td></tr>
+</table>
+
+<details><summary>Read the voiceover scripts in this section</summary>
+
+<details><summary><b>01. Use your Mac's Chrome from your phone</b></summary>
+
+1. I'm a solutions person. I find a problem, and I find a solution for it.
+2. My problem: I couldn't fully do everything from my phone. I always had to get back to my Mac.
+3. Claude Duet's cloud browser can't open some sites, like Google AI Studio. Others need my sign-in, like a supplier portal.
+4. So I'd head back to the Mac, just to finish the job or grab the file. I was frustrated. That was the bottleneck.
+5. So I found two workarounds. Now I get the whole job done from Claude Duet. Here's the first one.
+6. Use your Mac's Chrome from your phone.
+7. Claude Duet can work in your Mac's Chrome instead. The catch: files download to the Mac, not your phone.
+8. So let's send them straight to Google Drive. You'll need three things.
+9. A Mac that stays on and awake, with Google Chrome open.
+10. The Claude in Chrome extension, signed in with your Claude account.
+11. And Google Drive for desktop, so your Drive is a folder on the Mac.
+12. Step one, on the Mac. In Chrome settings, open Downloads, and change the location to your Google Drive folder.
+13. Step two. From your iPhone, ask Claude Duet, and name the site.
+14. Like: Download last month's invoice from my supplier portal.
+15. Or: Make a voice clip in Google AI Studio, and download it.
+16. Claude Duet asks to use your Chrome, then works there. The file saves to Drive.
+17. Open the Drive app on your phone, and it's there.
+18. If the Mac sleeps, nothing runs. Keep it plugged in and awake.
+19. Want to keep Downloads as it is? The next video shows another way.
+20. That's how I use my Mac's Chrome from my phone, with no trips back to the Mac.
+21. This is an unofficial tutorial, not affiliated with Anthropic.
+
+[Full script with notes](scripts/power-user/01-use-your-mac-s-chrome-from-your-phone.md)
+
+</details>
+
+<details><summary><b>02. Send Mac downloads to Drive</b></summary>
+
+1. I hate going back to my Mac just to move one file.
+2. When Claude Duet works in my Mac's Chrome, the file lands in Downloads. And I'm stuck again.
+3. So here's my second workaround. The whole job ends on my phone, and Chrome's settings stay as they are.
+4. Send Mac downloads to Drive, from your phone.
+5. A small helper on the Mac moves new files into Google Drive. Setup takes about five minutes.
+6. You'll need a Mac that stays on and awake, with Chrome and the Claude in Chrome extension.
+7. Google Drive for desktop, so your Drive is a folder on the Mac.
+8. And the Claude app for Mac, signed in to the same Claude account.
+9. Step one. Give the Claude app permission. Open System Settings, then Privacy and Security, then Full Disk Access.
+10. Turn on every Claude entry in the list, then quit and reopen the Claude app.
+11. Without this, macOS blocks the Google Drive folder, and the move fails.
+12. Step two. In the Claude app, open the Code tab, and start a new session in your Downloads folder.
+13. Then add a second folder: your Google Drive folder.
+14. Step three. Pick the smallest model, Haiku. Moving files is a simple job, so it doesn't need more.
+15. Step four. Type slash remote-control, then a name, like Claude Duet.
+16. Now Claude Duet can reach this session by its name.
+17. Step five. Give the session its one job: When I ask, move new files from Downloads into My Drive.
+18. Leave the Mac on, and head out.
+19. From your iPhone, ask Claude Duet for the task.
+20. Like: Make a voice clip in Google AI Studio, and download it.
+21. Claude Duet works in Chrome on your Mac. The file lands in Downloads.
+22. Then ask: Move it to my Google Drive.
+23. Claude Duet sends the job to your helper session, and asks you first. Tap to approve.
+24. Moments later, it's in My Drive, on your phone.
+25. It works for any download, like an invoice or a report.
+26. If the Mac sleeps, or the Claude app quits, nothing runs. Keep it plugged in and awake.
+27. That's how I send downloads to Drive from my phone, without going back to my Mac.
+28. This is an unofficial tutorial, not affiliated with Anthropic.
+
+[Full script with notes](scripts/power-user/02-send-mac-downloads-to-drive.md)
+
+</details>
+
+</details>
+
 ## How the videos are made
 
-- Vertical 9:16, about 90 seconds each, made for phones.
+- Vertical 9:16, made for phones. Most run about 90 seconds; the power-user setups run two to two and a half minutes.
 - The app is shown as an **animated simulation**, not a screen recording. Layouts follow official screenshots where they exist; anything drawn without a reference is listed at the end of each script.
 - Voiceover is AI-generated (Google AI Studio). Music is original. Title cards contain no Anthropic logos.
 
@@ -691,6 +768,7 @@ scripts/
   bonus/              credit tips, videos 11-12
   everyday/           everyday tips 1-10
   standalone/         Claude or Claude Duet?
+  power-user/         power user tips 1-2
 ```
 
 ## Spotted a mistake?
